@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Amar Art and Work">
+  <rect width="64" height="64" rx="14" fill="#5B0C1F" />
+  <g transform="translate(8, 12) scale(0.872)">
+    <polygon points="22,0 32.2,0 10.2,44 0,44" fill="#F3CBD3" />
+    <polygon points="35.5,5 55,44 45.2,44 35.5,24.6 25.8,44 16,44" fill="#F3CBD3" />
+    <polygon points="35.5,33.5 40.7,44 30.3,44" fill="#F3CBD3" />
+  </g>
+</svg>
